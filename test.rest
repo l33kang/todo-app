@@ -1,0 +1,50 @@
+### GET
+GET http://localhost:8585/
+
+### Register User Test
+POST http://localhost:8585/api/users/register
+Content-Type: application/json
+
+{
+  "email": "testuser",
+  "password": "testpassword"
+}
+
+### Login User Test
+POST http://localhost:8585/api/users/login
+Content-Type: application/json
+
+{
+  "email": "testuser",
+  "password": "testpassword"
+}
+
+### Get Todos Test
+GET http://localhost:8585/api/todos/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OWRmOTZiNTJhY2ZiMGQ0OTU3N2E2ZiIsImlhdCI6MTc1NTE4MzgzMywiZXhwIjoxNzU1MzU2NjMzfQ.qlUVhDIQ95yrQeK5wMFCl2IPUuECzCos57JqauXlmrg
+
+### Create Todo Test
+POST http://localhost:8585/api/todos
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OWRmOTZiNTJhY2ZiMGQ0OTU3N2E2ZiIsImlhdCI6MTc1NTE4MzgzMywiZXhwIjoxNzU1MzU2NjMzfQ.qlUVhDIQ95yrQeK5wMFCl2IPUuECzCos57JqauXlmrg
+
+{
+  "title": "New Todo3"
+}
+
+### Get a specific todo Test
+GET http://localhost:8585/api/todos/689e312aca205d58c9674f5f
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OWRmOTZiNTJhY2ZiMGQ0OTU3N2E2ZiIsImlhdCI6MTc1NTE4MzgzMywiZXhwIjoxNzU1MzU2NjMzfQ.qlUVhDIQ95yrQeK5wMFCl2IPUuECzCos57JqauXlmrg
+
+### Update Todo Test
+PATCH  http://localhost:8585/api/todos/689e312aca205d58c9674f5f
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OWRmOTZiNTJhY2ZiMGQ0OTU3N2E2ZiIsImlhdCI6MTc1NTE4MzgzMywiZXhwIjoxNzU1MzU2NjMzfQ.qlUVhDIQ95yrQeK5wMFCl2IPUuECzCos57JqauXlmrg
+Content-Type: application/json
+
+{
+  "completed": true
+}
+
+### Delete Todo Test
+DELETE http://localhost:8585/api/todos/689e2fd62e04e5ee1d36176a
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OWRmOTZiNTJhY2ZiMGQ0OTU3N2E2ZiIsImlhdCI6MTc1NTE4MzgzMywiZXhwIjoxNzU1MzU2NjMzfQ.qlUVhDIQ95yrQeK5wMFCl2IPUuECzCos57JqauXlmrg
